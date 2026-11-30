@@ -1,9 +1,10 @@
 # ichava/icon-sets-heroicons
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-heroicons)](https://packagist.org/packages/ichava/icon-sets-heroicons)
 [![Tests](https://github.com/ichava/icon-sets-heroicons/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-heroicons/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-heroicons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-heroicons/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-heroicons` is not on Packagist, and installs come from the GitHub tags.
 
 > Heroicons for the Ichava Laravel icon ecosystem: 1,288 SVGs across `outline` (324), `solid` (324), `mini` (324), `micro` (316), vendored from `heroicons` 2.2.0.
 
